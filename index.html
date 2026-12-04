@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>trix stats</title>
+  <meta name="description" content="Downloads, Homebrew installs and traffic for leofle/trix, updated daily.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237aa2f7'/%3E%3Cpath d='M8 22V14M14 22V9M20 22V16M26 22V11' stroke='%231a1b26' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1><span class="mark">trix</span> stats</h1>
+      <p class="meta" id="meta">Loading…</p>
+    </div>
+    <nav class="links">
+      <a href="https://github.com/leofle/trix">GitHub</a>
+      <a href="https://github.com/leofle/trix/releases">Releases</a>
+      <a href="#api">API</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tiles" id="tiles" aria-label="Totals"></section>
+
+    <section class="card wide">
+      <div class="card-head">
+        <h2>Downloads per release</h2>
+        <p class="hint">Binary downloads of each release, oldest to newest. Homebrew installs and upgrades are included.</p>
+      </div>
+      <div class="chart" id="chart-releases"></div>
+    </section>
+
+    <div class="grid">
+      <section class="card">
+        <div class="card-head">
+          <h2>Downloads per day</h2>
+          <p class="hint" id="daily-hint">From one snapshot a day.</p>
+        </div>
+        <div class="chart" id="chart-daily"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>By platform</h2>
+          <p class="hint">All-time binary downloads.</p>
+        </div>
+        <div id="platforms" class="hbars"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Homebrew tap clones</h2>
+          <p class="hint">leofle/homebrew-trix, per day. <code>brew install</code> and <code>brew update</code> both clone or fetch it.</p>
+        </div>
+        <div class="chart" id="chart-tap"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-head">
+          <h2>Repo traffic</h2>
+          <p class="hint">leofle/trix, unique visitors and cloners per day. Clones include CI and your own agents.</p>
+        </div>
+        <div class="chart" id="chart-repo"></div>
+      </section>
+    </div>
+
+    <section class="card wide" id="api">
+      <div class="card-head">
+        <h2>API</h2>
+        <p class="hint">Static JSON, refreshed once a day, readable from anywhere (CORS is open).</p>
+      </div>
+      <div id="endpoints" class="endpoints"></div>
+      <pre class="snippet" id="curl"></pre>
+    </section>
+  </main>
+
+  <footer class="notes">
+    <p><strong>What the numbers mean.</strong> Downloads count every fetch of a release binary, so each upgrade counts again, and so do your own downloads and CI. Homebrew doesn't publish install counts for third-party taps; tap clones are the closest stand-in. GitHub keeps traffic for 14 days only; this dashboard keeps every day since it started collecting. <code>cargo install</code> from source isn't counted anywhere.</p>
+  </footer>
+
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

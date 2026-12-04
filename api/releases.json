@@ -1,0 +1,860 @@
+{
+ "generated_at": "2026-12-04T22:41:52+00:00",
+ "repo": "leofle/trix",
+ "platforms": {
+  "macos-arm64": "macOS \u00b7 Apple Silicon",
+  "macos-x86_64": "macOS \u00b7 Intel",
+  "linux-x86_64": "Linux \u00b7 x86_64",
+  "linux-arm64": "Linux \u00b7 arm64",
+  "arch-x86_64": "Arch package \u00b7 x86_64",
+  "arch-arm64": "Arch package \u00b7 arm64"
+ },
+ "releases": [
+  {
+   "tag": "v1.7.12",
+   "published_at": "2026-11-30T04:01:55Z",
+   "prerelease": false,
+   "downloads": 28,
+   "by_platform": {
+    "macos-arm64": 11,
+    "macos-x86_64": 2,
+    "linux-x86_64": 10,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 21,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.12"
+  },
+  {
+   "tag": "v1.7.11",
+   "published_at": "2026-11-30T00:58:12Z",
+   "prerelease": false,
+   "downloads": 17,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 6,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 20,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.11"
+  },
+  {
+   "tag": "v1.7.10",
+   "published_at": "2026-11-30T00:03:10Z",
+   "prerelease": false,
+   "downloads": 16,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 6,
+    "linux-arm64": 2,
+    "arch-x86_64": 2,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 16,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.10"
+  },
+  {
+   "tag": "v1.7.9",
+   "published_at": "2026-11-29T23:27:30Z",
+   "prerelease": false,
+   "downloads": 20,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 3,
+    "linux-x86_64": 6,
+    "linux-arm64": 3,
+    "arch-x86_64": 2,
+    "arch-arm64": 2
+   },
+   "pkgbuild": 2,
+   "checksums": 20,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.9"
+  },
+  {
+   "tag": "v1.7.8",
+   "published_at": "2026-11-27T02:41:18Z",
+   "prerelease": false,
+   "downloads": 26,
+   "by_platform": {
+    "macos-arm64": 9,
+    "macos-x86_64": 2,
+    "linux-x86_64": 10,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 21,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.8"
+  },
+  {
+   "tag": "v1.7.7",
+   "published_at": "2026-11-26T20:05:43Z",
+   "prerelease": false,
+   "downloads": 15,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.7"
+  },
+  {
+   "tag": "v1.7.6",
+   "published_at": "2026-11-26T17:52:47Z",
+   "prerelease": false,
+   "downloads": 14,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.6"
+  },
+  {
+   "tag": "v1.7.5",
+   "published_at": "2026-11-26T05:49:15Z",
+   "prerelease": false,
+   "downloads": 18,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 2,
+    "linux-x86_64": 6,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 16,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.5"
+  },
+  {
+   "tag": "v1.7.4",
+   "published_at": "2026-11-26T05:26:35Z",
+   "prerelease": false,
+   "downloads": 13,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 2,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.4"
+  },
+  {
+   "tag": "v1.7.3",
+   "published_at": "2026-11-26T03:42:58Z",
+   "prerelease": false,
+   "downloads": 15,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.3"
+  },
+  {
+   "tag": "v1.7.2",
+   "published_at": "2026-11-25T17:36:51Z",
+   "prerelease": false,
+   "downloads": 16,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.2"
+  },
+  {
+   "tag": "v1.7.1",
+   "published_at": "2026-11-25T15:03:10Z",
+   "prerelease": false,
+   "downloads": 20,
+   "by_platform": {
+    "macos-arm64": 8,
+    "macos-x86_64": 2,
+    "linux-x86_64": 6,
+    "linux-arm64": 2,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 17,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.1"
+  },
+  {
+   "tag": "v1.7.0",
+   "published_at": "2026-11-25T04:52:56Z",
+   "prerelease": false,
+   "downloads": 14,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 2,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.7.0"
+  },
+  {
+   "tag": "v1.6.1",
+   "published_at": "2026-11-23T05:36:52Z",
+   "prerelease": false,
+   "downloads": 29,
+   "by_platform": {
+    "macos-arm64": 12,
+    "macos-x86_64": 2,
+    "linux-x86_64": 10,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 22,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.6.1"
+  },
+  {
+   "tag": "v1.6.0",
+   "published_at": "2026-11-23T05:17:10Z",
+   "prerelease": false,
+   "downloads": 13,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 2,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.6.0"
+  },
+  {
+   "tag": "v1.5.0",
+   "published_at": "2026-11-23T00:03:36Z",
+   "prerelease": false,
+   "downloads": 16,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 3,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.5.0"
+  },
+  {
+   "tag": "v1.4.3",
+   "published_at": "2026-11-22T05:15:58Z",
+   "prerelease": false,
+   "downloads": 19,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 2,
+    "linux-x86_64": 6,
+    "linux-arm64": 2,
+    "arch-x86_64": 2,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 17,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.4.3"
+  },
+  {
+   "tag": "v1.4.2",
+   "published_at": "2026-11-22T03:53:18Z",
+   "prerelease": false,
+   "downloads": 15,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 2,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.4.2"
+  },
+  {
+   "tag": "v1.4.1",
+   "published_at": "2026-11-21T21:58:02Z",
+   "prerelease": false,
+   "downloads": 20,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 3,
+    "linux-x86_64": 6,
+    "linux-arm64": 4,
+    "arch-x86_64": 1,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.4.1"
+  },
+  {
+   "tag": "v1.4.0",
+   "published_at": "2026-11-18T23:13:18Z",
+   "prerelease": false,
+   "downloads": 32,
+   "by_platform": {
+    "macos-arm64": 10,
+    "macos-x86_64": 3,
+    "linux-x86_64": 12,
+    "linux-arm64": 3,
+    "arch-x86_64": 2,
+    "arch-arm64": 2
+   },
+   "pkgbuild": 2,
+   "checksums": 29,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.4.0"
+  },
+  {
+   "tag": "v1.3.3",
+   "published_at": "2026-11-18T02:39:59Z",
+   "prerelease": false,
+   "downloads": 24,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 3,
+    "linux-x86_64": 8,
+    "linux-arm64": 3,
+    "arch-x86_64": 2,
+    "arch-arm64": 2
+   },
+   "pkgbuild": 2,
+   "checksums": 22,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.3.3"
+  },
+  {
+   "tag": "v1.3.2",
+   "published_at": "2026-11-17T22:45:00Z",
+   "prerelease": false,
+   "downloads": 21,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 3,
+    "linux-x86_64": 6,
+    "linux-arm64": 3,
+    "arch-x86_64": 2,
+    "arch-arm64": 2
+   },
+   "pkgbuild": 2,
+   "checksums": 20,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.3.2"
+  },
+  {
+   "tag": "v1.3.1",
+   "published_at": "2026-11-17T20:00:51Z",
+   "prerelease": false,
+   "downloads": 21,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 2,
+    "linux-x86_64": 8,
+    "linux-arm64": 2,
+    "arch-x86_64": 2,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 20,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.3.1"
+  },
+  {
+   "tag": "v1.3.0",
+   "published_at": "2026-11-17T18:49:26Z",
+   "prerelease": false,
+   "downloads": 16,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 2,
+    "arch-x86_64": 2,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.3.0"
+  },
+  {
+   "tag": "v1.2.4",
+   "published_at": "2026-11-16T16:44:42Z",
+   "prerelease": false,
+   "downloads": 23,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 2,
+    "linux-x86_64": 8,
+    "linux-arm64": 4,
+    "arch-x86_64": 2,
+    "arch-arm64": 1
+   },
+   "pkgbuild": 1,
+   "checksums": 16,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.2.4"
+  },
+  {
+   "tag": "v1.2.3",
+   "published_at": "2026-11-16T04:46:52Z",
+   "prerelease": false,
+   "downloads": 13,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 10,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.2.3"
+  },
+  {
+   "tag": "v1.2.2",
+   "published_at": "2026-11-16T01:59:08Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.2.2"
+  },
+  {
+   "tag": "v1.2.1",
+   "published_at": "2026-11-16T00:01:03Z",
+   "prerelease": false,
+   "downloads": 25,
+   "by_platform": {
+    "macos-arm64": 12,
+    "macos-x86_64": 2,
+    "linux-x86_64": 10,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 22,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.2.1"
+  },
+  {
+   "tag": "v1.2.0",
+   "published_at": "2026-11-15T23:13:31Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.2.0"
+  },
+  {
+   "tag": "v1.1.6",
+   "published_at": "2026-11-15T21:55:13Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.6"
+  },
+  {
+   "tag": "v1.1.5",
+   "published_at": "2026-11-15T17:21:03Z",
+   "prerelease": false,
+   "downloads": 12,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.5"
+  },
+  {
+   "tag": "v1.1.4",
+   "published_at": "2026-11-15T16:40:50Z",
+   "prerelease": false,
+   "downloads": 9,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.4"
+  },
+  {
+   "tag": "v1.1.3",
+   "published_at": "2026-11-15T16:11:38Z",
+   "prerelease": false,
+   "downloads": 9,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.3"
+  },
+  {
+   "tag": "v1.1.2",
+   "published_at": "2026-11-15T05:48:22Z",
+   "prerelease": false,
+   "downloads": 12,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 10,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.2"
+  },
+  {
+   "tag": "v1.1.1",
+   "published_at": "2026-11-15T05:20:47Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.1"
+  },
+  {
+   "tag": "v1.1.0",
+   "published_at": "2026-11-15T04:36:39Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.1.0"
+  },
+  {
+   "tag": "v1.0.10",
+   "published_at": "2026-11-15T03:49:08Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.10"
+  },
+  {
+   "tag": "v1.0.9",
+   "published_at": "2026-11-15T03:21:08Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.9"
+  },
+  {
+   "tag": "v1.0.8",
+   "published_at": "2026-11-15T02:20:53Z",
+   "prerelease": false,
+   "downloads": 13,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 12,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.8"
+  },
+  {
+   "tag": "v1.0.7",
+   "published_at": "2026-11-14T23:30:42Z",
+   "prerelease": false,
+   "downloads": 18,
+   "by_platform": {
+    "macos-arm64": 8,
+    "macos-x86_64": 2,
+    "linux-x86_64": 7,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 15,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.7"
+  },
+  {
+   "tag": "v1.0.6",
+   "published_at": "2026-11-14T22:50:34Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.6"
+  },
+  {
+   "tag": "v1.0.5",
+   "published_at": "2026-11-14T22:19:26Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 3,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.5"
+  },
+  {
+   "tag": "v1.0.4",
+   "published_at": "2026-11-14T20:56:05Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.4"
+  },
+  {
+   "tag": "v1.0.3",
+   "published_at": "2026-11-14T01:01:29Z",
+   "prerelease": false,
+   "downloads": 11,
+   "by_platform": {
+    "macos-arm64": 5,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.3"
+  },
+  {
+   "tag": "v1.0.2",
+   "published_at": "2026-11-13T23:06:13Z",
+   "prerelease": false,
+   "downloads": 10,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 3,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.2"
+  },
+  {
+   "tag": "v1.0.1",
+   "published_at": "2026-11-13T22:10:54Z",
+   "prerelease": false,
+   "downloads": 11,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 8,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.1"
+  },
+  {
+   "tag": "v1.0.0",
+   "published_at": "2026-11-13T20:54:53Z",
+   "prerelease": false,
+   "downloads": 11,
+   "by_platform": {
+    "macos-arm64": 4,
+    "macos-x86_64": 2,
+    "linux-x86_64": 4,
+    "linux-arm64": 1,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 16,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.0.0"
+  }
+ ]
+}

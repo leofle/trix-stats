@@ -1,0 +1,10 @@
+{
+ "generated_at": "2026-12-04T22:41:52+00:00",
+ "about": "Daily stats for github.com/leofle/trix, updated once a day.",
+ "endpoints": {
+  "latest.json": "current totals: downloads (all time, 1/7/30 days), by platform, latest release, stars, 14-day traffic",
+  "history.json": "one snapshot per day, daily download counts, and per-day clone/view traffic for trix and its Homebrew tap",
+  "releases.json": "downloads per release and platform",
+  "badge.json": "a shields.io endpoint badge: https://img.shields.io/endpoint?url=<this folder>/badge.json"
+ }
+}
