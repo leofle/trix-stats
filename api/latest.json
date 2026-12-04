@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:41:52+00:00",
+ "generated_at": "2026-12-04T22:50:22+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
@@ -75,6 +75,6 @@
    "uniques": 45
   }
  },
- "traffic_updated_at": "2026-12-04T22:07:30+00:00",
- "traffic_note": "traffic not updated on 2026-12-04: HTTP 403 (TRAFFIC_TOKEN missing or without access)"
+ "traffic_updated_at": "2026-12-04T22:50:22+00:00",
+ "traffic_note": null
 }
