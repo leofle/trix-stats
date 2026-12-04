@@ -124,40 +124,6 @@ h1 .mark { color: var(--accent); }
 .hbar .fill { height: 100%; background: var(--accent); border-radius: 4px; }
 .hbar.extra .fill { background: var(--muted); opacity: 0.5; }
 
-.endpoints { display: grid; gap: 8px; }
-.endpoint {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 4px 12px;
-  align-items: center;
-  padding: 10px 12px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-}
-.endpoint a { font-family: ui-monospace, Menlo, monospace; font-size: 13px; overflow-wrap: anywhere; }
-.endpoint p { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 13px; }
-.endpoint button {
-  font: inherit;
-  font-size: 12px;
-  color: var(--text);
-  background: transparent;
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 3px 10px;
-  cursor: pointer;
-}
-.endpoint button:hover { border-color: var(--accent); }
-.snippet {
-  margin: 12px 0 0;
-  padding: 12px;
-  background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  overflow-x: auto;
-  font-size: 12.5px;
-  line-height: 1.6;
-}
-
 .notes { color: var(--muted); font-size: 13px; padding-bottom: 40px; }
 .notes strong { color: var(--text); font-weight: 600; }
 

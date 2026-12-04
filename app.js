@@ -209,30 +209,6 @@ function trafficChart(el, sets, aria) {
   });
 }
 
-function api() {
-  const base = new URL("api/", location.href).href;
-  const list = [
-    ["latest.json", "Current totals: downloads (all time, last 1, 7 and 30 days), by platform, latest release, stars, 14-day traffic."],
-    ["history.json", "One snapshot a day, downloads per day, and per-day clones and views for trix and its Homebrew tap."],
-    ["releases.json", "Downloads per release and platform."],
-    ["badge.json", "A shields.io endpoint badge for a README."],
-    ["index.json", "This list, as JSON."],
-  ];
-  $("#endpoints").innerHTML = list.map(([name, about]) =>
-    `<div class="endpoint"><a href="${esc(base + name)}">${esc(base + name)}</a><button type="button" data-copy="${esc(base + name)}">Copy</button><p>${esc(about)}</p></div>`).join("");
-  $("#endpoints").addEventListener("click", async (ev) => {
-    const b = ev.target.closest("button[data-copy]");
-    if (!b) return;
-    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; } catch { b.textContent = "Copy failed"; }
-    setTimeout(() => { b.textContent = "Copy"; }, 1500);
-  });
-  const badge = `https://img.shields.io/endpoint?url=${encodeURIComponent(base + "badge.json")}`;
-  $("#curl").textContent =
-    `# total downloads\ncurl -s ${base}latest.json | jq .downloads.total\n\n` +
-    `# in JavaScript, from any page\nconst stats = await (await fetch("${base}latest.json")).json();\n\n` +
-    `# README badge\n![downloads](${badge})`;
-}
-
 async function main() {
   try {
     const get = (n) => fetch(`api/${n}.json`, { cache: "no-cache" }).then((r) => {
@@ -258,7 +234,6 @@ async function main() {
   } catch (e) {
     $("#meta").textContent = `Couldn't load the data: ${e.message}`;
   }
-  api();
 }
 
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => redraws.forEach((d) => d()));
