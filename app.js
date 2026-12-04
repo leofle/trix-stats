@@ -61,24 +61,37 @@ function empty(el, text) {
   el.innerHTML = `<div class="empty">${esc(text)}</div>`;
 }
 
-// spec: { labels, series: [{ name, values, color, type: "bar" | "line" }], xLabel(i), tip(i) }
+// The same color for a platform everywhere it appears.
+const PLATFORM_COLORS = {
+  "macos-arm64": "--blue", "macos-x86_64": "--magenta",
+  "linux-x86_64": "--green", "linux-arm64": "--teal",
+  "arch-x86_64": "--orange", "arch-arm64": "--yellow",
+};
+
+// spec: { labels, series: [{ name, values, color, type: "bar" | "line" | "stack" }], xLabel(i), tip(i) }
 function chart(el, spec) {
   const draw = () => {
     const n = spec.labels.length;
     if (!n) return empty(el, spec.empty || "No data yet.");
+    const color = (s) => css(s.color);
+    // The legend first, so the plot gets whatever height it leaves (it wraps on phones).
     const legend = spec.series.length > 1;
+    el.innerHTML = legend
+      ? `<div class="legend">${spec.series.map((s) => `<span><i style="background:${color(s)}"></i>${esc(s.name)}</span>`).join("")}</div>`
+      : "";
     const W = el.clientWidth;
-    const H = el.clientHeight - (legend ? 24 : 0);
+    const H = el.clientHeight - (legend ? el.querySelector(".legend").offsetHeight + 6 : 0);
     const pad = { l: 38, r: 8, t: 10, b: 24 };
     const iw = Math.max(10, W - pad.l - pad.r);
     const ih = Math.max(10, H - pad.t - pad.b);
-    const max = Math.max(...spec.series.flatMap((s) => s.values.filter((v) => v != null)), 1);
+    const stacks = spec.series.filter((s) => s.type === "stack");
+    const totals = spec.labels.map((_, i) => stacks.reduce((t, s) => t + (s.values[i] || 0), 0));
+    const max = Math.max(...spec.series.filter((s) => s.type !== "stack").flatMap((s) => s.values.filter((v) => v != null)), ...totals, 1);
     const ticks = niceTicks(max);
     const top = ticks[ticks.length - 1];
     const y = (v) => pad.t + ih - (v / top) * ih;
     const step = iw / n;
     const cx = (i) => pad.l + step * i + step / 2;
-    const color = (s) => css(s.color);
 
     let svg = `<svg width="${W}" height="${H}" role="img" aria-label="${esc(spec.aria || "")}">`;
     for (const t of ticks) {
@@ -97,9 +110,27 @@ function chart(el, spec) {
         svg += `<rect x="${cx(i) + off - bw / 2}" y="${pad.t + ih - h}" width="${bw}" height="${h}" rx="${Math.min(3, bw / 3)}" fill="${color(s)}"/>`;
       });
     });
+    if (stacks.length) {
+      const sw = Math.max(1, Math.min(26, step * 0.72));
+      const edge = css("--surface");
+      totals.forEach((_, i) => {
+        let base = 0;
+        for (const s of stacks) {
+          const v = s.values[i] || 0;
+          if (!v) continue;
+          const y1 = y(base + v);
+          svg += `<rect x="${cx(i) - sw / 2}" y="${y1}" width="${sw}" height="${Math.max(1, y(base) - y1)}" fill="${color(s)}" stroke="${edge}" stroke-width="0.75"/>`;
+          base += v;
+        }
+      });
+    }
     for (const s of spec.series.filter((s) => s.type === "line")) {
       const pts = s.values.map((v, i) => (v == null ? null : `${cx(i)},${y(v)}`));
       const d = pts.reduce((acc, p, i) => (p ? `${acc}${acc && pts[i - 1] ? "L" : "M"}${p}` : acc), "");
+      const xs = s.values.map((v, i) => (v == null ? null : i)).filter((i) => i != null);
+      if (xs.length > 1 && xs.length === xs[xs.length - 1] - xs[0] + 1) {
+        svg += `<path d="${d}L${cx(xs[xs.length - 1])},${y(0)}L${cx(xs[0])},${y(0)}Z" fill="${color(s)}" fill-opacity="0.13" stroke="none"/>`;
+      }
       svg += `<path d="${d}" fill="none" stroke="${color(s)}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
       if (n <= 40) pts.forEach((p) => { if (p) { const [px, py] = p.split(","); svg += `<circle cx="${px}" cy="${py}" r="2.5" fill="${color(s)}"/>`; } });
     }
@@ -110,10 +141,7 @@ function chart(el, spec) {
     }
     svg += `<rect id="hit" x="${pad.l}" y="0" width="${iw}" height="${H}" fill="transparent"/></svg>`;
 
-    const leg = legend
-      ? `<div class="legend">${spec.series.map((s) => `<span><i style="background:${color(s)}"></i>${esc(s.name)}</span>`).join("")}</div>`
-      : "";
-    el.innerHTML = svg + leg;
+    el.insertAdjacentHTML("afterbegin", svg);
 
     const hv = el.querySelector("#hv");
     const hit = el.querySelector("#hit");
@@ -144,14 +172,14 @@ function tiles(latest, history, releases) {
   const rel = latest.latest_release;
   const first = releases.releases[releases.releases.length - 1];
   const items = [
-    ["Downloads, all time", fmt(d.total), since],
-    ["Homebrew tap, 14 days", fmt(tap && tap.uniques), tap ? `unique cloners · ${fmt(tap.count)} clones` : "needs TRAFFIC_TOKEN"],
-    ["Latest release", rel ? esc(rel.tag) : "—", rel ? `${fmt(rel.downloads)} downloads · ${day(rel.published_at)}` : ""],
-    ["Releases", fmt(latest.releases), first ? `since ${fullDay(first.published_at)}` : ""],
-    ["Stars", fmt(latest.repo_stats.stars), `${fmt(latest.repo_stats.forks)} fork${latest.repo_stats.forks === 1 ? "" : "s"}`],
+    ["--blue", "Downloads, all time", fmt(d.total), since],
+    ["--orange", "Homebrew tap, 14 days", fmt(tap && tap.uniques), tap ? `unique cloners · <b>${fmt(tap.count)}</b> clones` : "needs TRAFFIC_TOKEN"],
+    ["--green", "Latest release", rel ? esc(rel.tag) : "—", rel ? `<b>${fmt(rel.downloads)}</b> downloads · ${day(rel.published_at)}` : ""],
+    ["--magenta", "Releases", fmt(latest.releases), first ? `since ${fullDay(first.published_at)}` : ""],
+    ["--yellow", "Stars", fmt(latest.repo_stats.stars), `<b>${fmt(latest.repo_stats.forks)}</b> fork${latest.repo_stats.forks === 1 ? "" : "s"}`],
   ];
-  $("#tiles").innerHTML = items.map(([label, value, sub]) =>
-    `<div class="tile"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`).join("");
+  $("#tiles").innerHTML = items.map(([c, label, value, sub]) =>
+    `<div class="tile" style="--c: var(${c})"><div class="label">${label}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`).join("");
 }
 
 function releaseChart(releases) {
@@ -160,12 +188,12 @@ function releaseChart(releases) {
   chart($("#chart-releases"), {
     aria: "Downloads per release",
     labels: rows.map((r) => r.tag),
-    series: [{ name: "Downloads", values: rows.map((r) => r.downloads), color: "--accent", type: "bar" }],
+    series: Object.keys(names).map((k) => ({ name: names[k], values: rows.map((r) => r.by_platform[k] || 0), color: PLATFORM_COLORS[k] || "--muted", type: "stack" })),
     xLabel: (i) => rows[i].tag,
     tip: (i) => {
       const r = rows[i];
       const parts = Object.entries(r.by_platform).filter(([, v]) => v).sort((a, b) => b[1] - a[1])
-        .map(([k, v]) => `<div class="k"><span>${esc(names[k] || k)}</span><span>${fmt(v)}</span></div>`).join("");
+        .map(([k, v]) => `<div class="k"><span><i style="background:${css(PLATFORM_COLORS[k] || "--muted")}"></i>${esc(names[k] || k)}</span><span>${fmt(v)}</span></div>`).join("");
       return `<b>${esc(r.tag)}</b> · ${fullDay(r.published_at)}<div class="k"><span>Downloads</span><span><b>${fmt(r.downloads)}</b></span></div>${parts}`;
     },
   });
@@ -178,7 +206,7 @@ function dailyChart(latest, history) {
     aria: "Downloads per day",
     empty: `Daily counts start after the second daily snapshot. Collecting since ${fullDay(latest.collecting_since)}.`,
     labels: rows.map((r) => r.date),
-    series: [{ name: "Downloads", values: rows.map((r) => r.downloads), color: "--accent", type: "bar" }],
+    series: [{ name: "Downloads", values: rows.map((r) => r.downloads), color: "--blue", type: "bar" }],
     xLabel: (i) => day(rows[i].date),
     tip: (i, body) => `<b>${fullDay(rows[i].date)}</b>${rows[i].days > 1 ? ` <span>(${rows[i].days} days)</span>` : ""}${body}`,
   });
@@ -191,7 +219,7 @@ function platforms(latest) {
   $("#platforms").innerHTML = rows.map((r) => {
     const pct = d.total ? Math.round((r.count / d.total) * 100) : 0;
     return `<div class="hbar"><div class="row"><span>${esc(r.label)}</span><span>${fmt(r.count)} · ${pct}%</span></div>` +
-      `<div class="track"><div class="fill" style="width:${(r.count / max) * 100}%"></div></div></div>`;
+      `<div class="track"><div class="fill" style="width:${(r.count / max) * 100}%;background:var(${PLATFORM_COLORS[r.key] || "--muted"})"></div></div></div>`;
   }).join("") + `<p class="hint">Not counted above: ${fmt(d.pkgbuild)} PKGBUILD and ${fmt(d.checksums)} checksum-file downloads.</p>`;
 }
 
@@ -224,12 +252,12 @@ async function main() {
     platforms(latest);
     const t = history.traffic;
     trafficChart($("#chart-tap"), [
-      { name: "Clones", rows: t["homebrew-trix"].clones, key: "count", color: "--accent", type: "bar" },
-      { name: "Unique cloners", rows: t["homebrew-trix"].clones, key: "uniques", color: "--second", type: "line" },
+      { name: "Clones", rows: t["homebrew-trix"].clones, key: "count", color: "--orange", type: "bar" },
+      { name: "Unique cloners", rows: t["homebrew-trix"].clones, key: "uniques", color: "--cyan", type: "line" },
     ], "Homebrew tap clones per day");
     trafficChart($("#chart-repo"), [
-      { name: "Unique visitors", rows: t.trix.views, key: "uniques", color: "--accent", type: "line" },
-      { name: "Unique cloners", rows: t.trix.clones, key: "uniques", color: "--second", type: "line" },
+      { name: "Unique visitors", rows: t.trix.views, key: "uniques", color: "--magenta", type: "line" },
+      { name: "Unique cloners", rows: t.trix.clones, key: "uniques", color: "--cyan", type: "line" },
     ], "Repo traffic per day");
   } catch (e) {
     $("#meta").textContent = `Couldn't load the data: ${e.message}`;

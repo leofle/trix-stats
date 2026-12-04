@@ -26,7 +26,7 @@
 
     <section class="card wide">
       <div class="card-head">
-        <h2>Downloads per release</h2>
+        <h2 class="multi">Downloads per release</h2>
         <p class="hint">Binary downloads of each release, oldest to newest. Homebrew installs and upgrades are included.</p>
       </div>
       <div class="chart" id="chart-releases"></div>
@@ -35,7 +35,7 @@
     <div class="grid">
       <section class="card">
         <div class="card-head">
-          <h2>Downloads per day</h2>
+          <h2 style="--c: var(--blue)">Downloads per day</h2>
           <p class="hint" id="daily-hint">From one snapshot a day.</p>
         </div>
         <div class="chart" id="chart-daily"></div>
@@ -43,7 +43,7 @@
 
       <section class="card">
         <div class="card-head">
-          <h2>By platform</h2>
+          <h2 class="multi">By platform</h2>
           <p class="hint">All-time binary downloads.</p>
         </div>
         <div id="platforms" class="hbars"></div>
@@ -51,7 +51,7 @@
 
       <section class="card">
         <div class="card-head">
-          <h2>Homebrew tap clones</h2>
+          <h2 style="--c: var(--orange)">Homebrew tap clones</h2>
           <p class="hint">leofle/homebrew-trix, per day. <code>brew install</code> and <code>brew update</code> both clone or fetch it.</p>
         </div>
         <div class="chart" id="chart-tap"></div>
@@ -59,7 +59,7 @@
 
       <section class="card">
         <div class="card-head">
-          <h2>Repo traffic</h2>
+          <h2 style="--c: var(--cyan)">Repo traffic</h2>
           <p class="hint">leofle/trix, unique visitors and cloners per day. Clones include CI and your own agents.</p>
         </div>
         <div class="chart" id="chart-repo"></div>
