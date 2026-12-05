@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T23:14:34+00:00",
+ "generated_at": "2026-12-05T15:29:45+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
   "total": 735,
-  "last_1d": null,
+  "last_1d": 0,
   "last_7d": null,
   "last_30d": null,
   "by_platform": [
@@ -57,8 +57,8 @@
  },
  "homebrew_tap": {
   "clones_14d": {
-   "count": 253,
-   "uniques": 127
+   "count": 242,
+   "uniques": 123
   },
   "views_14d": {
    "count": 11,
@@ -67,14 +67,14 @@
  },
  "repo_traffic": {
   "clones_14d": {
-   "count": 2040,
-   "uniques": 438
+   "count": 2018,
+   "uniques": 435
   },
   "views_14d": {
    "count": 187,
    "uniques": 45
   }
  },
- "traffic_updated_at": "2026-12-04T23:14:34+00:00",
+ "traffic_updated_at": "2026-12-05T15:29:45+00:00",
  "traffic_note": null
 }
