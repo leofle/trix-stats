@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T19:03:01+00:00",
+ "generated_at": "2026-12-08T18:06:02+00:00",
  "repo": "leofle/trix",
  "platforms": {
   "macos-arm64": "macOS \u00b7 Apple Silicon",
@@ -14,10 +14,10 @@
    "tag": "v1.7.19",
    "published_at": "2026-12-06T22:02:03Z",
    "prerelease": false,
-   "downloads": 22,
+   "downloads": 23,
    "by_platform": {
     "macos-arm64": 7,
-    "macos-x86_64": 2,
+    "macos-x86_64": 3,
     "linux-x86_64": 8,
     "linux-arm64": 3,
     "arch-x86_64": 1,
