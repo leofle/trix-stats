@@ -1,51 +1,51 @@
 {
- "generated_at": "2026-12-08T18:06:02+00:00",
+ "generated_at": "2026-12-09T20:37:04+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
-  "total": 859,
-  "last_1d": 1,
+  "total": 1143,
+  "last_1d": 284,
   "last_7d": null,
   "last_30d": null,
   "by_platform": [
    {
     "key": "macos-arm64",
     "label": "macOS \u00b7 Apple Silicon",
-    "count": 274
+    "count": 329
    },
    {
     "key": "macos-x86_64",
     "label": "macOS \u00b7 Intel",
-    "count": 116
+    "count": 170
    },
    {
     "key": "linux-x86_64",
     "label": "Linux \u00b7 x86_64",
-    "count": 280
+    "count": 337
    },
    {
     "key": "linux-arm64",
     "label": "Linux \u00b7 arm64",
-    "count": 112
+    "count": 166
    },
    {
     "key": "arch-x86_64",
     "label": "Arch package \u00b7 x86_64",
-    "count": 41
+    "count": 73
    },
    {
     "key": "arch-arm64",
     "label": "Arch package \u00b7 arm64",
-    "count": 36
+    "count": 68
    }
   ],
-  "pkgbuild": 36,
-  "checksums": 757
+  "pkgbuild": 68,
+  "checksums": 759
  },
  "latest_release": {
   "tag": "v1.7.19",
   "published_at": "2026-12-06T22:02:03Z",
-  "downloads": 23,
+  "downloads": 32,
   "url": "https://github.com/leofle/trix/releases/tag/v1.7.19"
  },
  "releases": 54,
@@ -57,7 +57,7 @@
  },
  "homebrew_tap": {
   "clones_14d": {
-   "count": 231,
+   "count": 227,
    "uniques": 117
   },
   "views_14d": {
@@ -67,14 +67,14 @@
  },
  "repo_traffic": {
   "clones_14d": {
-   "count": 1891,
-   "uniques": 419
+   "count": 1811,
+   "uniques": 404
   },
   "views_14d": {
-   "count": 150,
-   "uniques": 37
+   "count": 147,
+   "uniques": 34
   }
  },
- "traffic_updated_at": "2026-12-08T18:06:02+00:00",
+ "traffic_updated_at": "2026-12-09T20:37:04+00:00",
  "traffic_note": null
 }
