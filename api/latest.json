@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-12-12T21:58:04+00:00",
+ "generated_at": "2026-12-13T21:19:51+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
-  "total": 1153,
-  "last_1d": 2,
-  "last_7d": 418,
+  "total": 1199,
+  "last_1d": 46,
+  "last_7d": 388,
   "last_30d": null,
   "by_platform": [
    {
     "key": "macos-arm64",
     "label": "macOS \u00b7 Apple Silicon",
-    "count": 333
+    "count": 341
    },
    {
     "key": "macos-x86_64",
     "label": "macOS \u00b7 Intel",
-    "count": 170
+    "count": 176
    },
    {
     "key": "linux-x86_64",
     "label": "Linux \u00b7 x86_64",
-    "count": 342
+    "count": 359
    },
    {
     "key": "linux-arm64",
     "label": "Linux \u00b7 arm64",
-    "count": 167
+    "count": 173
    },
    {
     "key": "arch-x86_64",
     "label": "Arch package \u00b7 x86_64",
-    "count": 73
+    "count": 77
    },
    {
     "key": "arch-arm64",
     "label": "Arch package \u00b7 arm64",
-    "count": 68
+    "count": 73
    }
   ],
-  "pkgbuild": 69,
-  "checksums": 767
+  "pkgbuild": 74,
+  "checksums": 816
  },
  "latest_release": {
-  "tag": "v1.7.19",
-  "published_at": "2026-12-06T22:02:03Z",
-  "downloads": 41,
-  "url": "https://github.com/leofle/trix/releases/tag/v1.7.19"
+  "tag": "v1.8.1",
+  "published_at": "2026-12-13T04:03:17Z",
+  "downloads": 22,
+  "url": "https://github.com/leofle/trix/releases/tag/v1.8.1"
  },
- "releases": 54,
+ "releases": 56,
  "repo_stats": {
   "stars": 6,
   "forks": 1,
@@ -75,6 +75,6 @@
    "uniques": 30
   }
  },
- "traffic_updated_at": "2026-12-12T21:58:04+00:00",
+ "traffic_updated_at": "2026-12-13T21:19:51+00:00",
  "traffic_note": null
 }
