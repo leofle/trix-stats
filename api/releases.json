@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:22:32+00:00",
+ "generated_at": "2026-12-16T02:11:38+00:00",
  "repo": "leofle/trix",
  "platforms": {
   "macos-arm64": "macOS \u00b7 Apple Silicon",
@@ -11,20 +11,56 @@
  },
  "releases": [
   {
-   "tag": "v1.8.2",
-   "published_at": "2026-12-13T22:28:49Z",
+   "tag": "v1.8.4",
+   "published_at": "2026-12-15T22:21:18Z",
    "prerelease": false,
-   "downloads": 24,
+   "downloads": 12,
+   "by_platform": {
+    "macos-arm64": 2,
+    "macos-x86_64": 2,
+    "linux-x86_64": 5,
+    "linux-arm64": 3,
+    "arch-x86_64": 0,
+    "arch-arm64": 0
+   },
+   "pkgbuild": 0,
+   "checksums": 14,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.8.4"
+  },
+  {
+   "tag": "v1.8.3",
+   "published_at": "2026-12-15T02:15:49Z",
+   "prerelease": false,
+   "downloads": 21,
    "by_platform": {
     "macos-arm64": 5,
     "macos-x86_64": 3,
-    "linux-x86_64": 8,
+    "linux-x86_64": 5,
+    "linux-arm64": 4,
+    "arch-x86_64": 2,
+    "arch-arm64": 2
+   },
+   "pkgbuild": 2,
+   "checksums": 20,
+   "other": 0,
+   "url": "https://github.com/leofle/trix/releases/tag/v1.8.3"
+  },
+  {
+   "tag": "v1.8.2",
+   "published_at": "2026-12-13T22:28:49Z",
+   "prerelease": false,
+   "downloads": 26,
+   "by_platform": {
+    "macos-arm64": 6,
+    "macos-x86_64": 3,
+    "linux-x86_64": 9,
     "linux-arm64": 4,
     "arch-x86_64": 2,
     "arch-arm64": 2
    },
    "pkgbuild": 4,
-   "checksums": 21,
+   "checksums": 23,
    "other": 0,
    "url": "https://github.com/leofle/trix/releases/tag/v1.8.2"
   },

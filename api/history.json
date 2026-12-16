@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T01:22:32+00:00",
+ "generated_at": "2026-12-16T02:11:38+00:00",
  "repo": "leofle/trix",
  "snapshots": [
   {
@@ -232,6 +232,27 @@
    "forks": 1,
    "watchers": 0,
    "open_issues": 0
+  },
+  {
+   "date": "2026-12-16",
+   "at": "2026-12-16T02:11:38+00:00",
+   "downloads": 1260,
+   "by_platform": {
+    "macos-arm64": 355,
+    "macos-x86_64": 184,
+    "linux-x86_64": 379,
+    "linux-arm64": 184,
+    "arch-x86_64": 81,
+    "arch-arm64": 77
+   },
+   "pkgbuild": 80,
+   "checksums": 875,
+   "releases": 59,
+   "latest": "v1.8.4",
+   "stars": 6,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues": 0
   }
  ],
  "daily_downloads": [
@@ -284,6 +305,11 @@
    "date": "2026-12-15",
    "downloads": 26,
    "days": 2
+  },
+  {
+   "date": "2026-12-16",
+   "downloads": 35,
+   "days": 1
   }
  ],
  "traffic": {
