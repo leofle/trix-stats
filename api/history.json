@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:50:24+00:00",
+ "generated_at": "2026-12-18T12:29:49+00:00",
  "repo": "leofle/trix",
  "snapshots": [
   {
@@ -274,6 +274,27 @@
    "forks": 1,
    "watchers": 0,
    "open_issues": 0
+  },
+  {
+   "date": "2026-12-18",
+   "at": "2026-12-18T12:29:49+00:00",
+   "downloads": 1270,
+   "by_platform": {
+    "macos-arm64": 360,
+    "macos-x86_64": 184,
+    "linux-x86_64": 384,
+    "linux-arm64": 184,
+    "arch-x86_64": 81,
+    "arch-arm64": 77
+   },
+   "pkgbuild": 81,
+   "checksums": 880,
+   "releases": 59,
+   "latest": "v1.8.4",
+   "stars": 6,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues": 0
   }
  ],
  "daily_downloads": [
@@ -335,6 +356,11 @@
   {
    "date": "2026-12-17",
    "downloads": 4,
+   "days": 1
+  },
+  {
+   "date": "2026-12-18",
+   "downloads": 3,
    "days": 1
   }
  ],
@@ -475,6 +501,11 @@
      "date": "2026-12-16",
      "count": 15,
      "uniques": 9
+    },
+    {
+     "date": "2026-12-17",
+     "count": 7,
+     "uniques": 7
     }
    ],
    "views": [
@@ -610,6 +641,11 @@
     },
     {
      "date": "2026-12-16",
+     "count": 1,
+     "uniques": 1
+    },
+    {
+     "date": "2026-12-17",
      "count": 1,
      "uniques": 1
     }
@@ -751,6 +787,11 @@
      "date": "2026-12-16",
      "count": 5,
      "uniques": 4
+    },
+    {
+     "date": "2026-12-17",
+     "count": 3,
+     "uniques": 2
     }
    ],
    "views": [
@@ -886,6 +927,11 @@
     },
     {
      "date": "2026-12-16",
+     "count": 0,
+     "uniques": 0
+    },
+    {
+     "date": "2026-12-17",
      "count": 0,
      "uniques": 0
     }
