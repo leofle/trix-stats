@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-12-20T11:57:37+00:00",
+ "generated_at": "2026-12-21T14:55:09+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
-  "total": 1278,
-  "last_1d": 2,
-  "last_7d": 79,
+  "total": 1302,
+  "last_1d": 24,
+  "last_7d": 103,
   "last_30d": null,
   "by_platform": [
    {
     "key": "macos-arm64",
     "label": "macOS \u00b7 Apple Silicon",
-    "count": 363
+    "count": 369
    },
    {
     "key": "macos-x86_64",
     "label": "macOS \u00b7 Intel",
-    "count": 185
+    "count": 188
    },
    {
     "key": "linux-x86_64",
     "label": "Linux \u00b7 x86_64",
-    "count": 386
+    "count": 394
    },
    {
     "key": "linux-arm64",
     "label": "Linux \u00b7 arm64",
-    "count": 184
+    "count": 187
    },
    {
     "key": "arch-x86_64",
     "label": "Arch package \u00b7 x86_64",
-    "count": 82
+    "count": 84
    },
    {
     "key": "arch-arm64",
     "label": "Arch package \u00b7 arm64",
-    "count": 78
+    "count": 80
    }
   ],
-  "pkgbuild": 82,
-  "checksums": 887
+  "pkgbuild": 84,
+  "checksums": 909
  },
  "latest_release": {
-  "tag": "v1.8.4",
-  "published_at": "2026-12-15T22:21:18Z",
-  "downloads": 30,
-  "url": "https://github.com/leofle/trix/releases/tag/v1.8.4"
+  "tag": "v1.8.5",
+  "published_at": "2026-12-21T01:51:36Z",
+  "downloads": 22,
+  "url": "https://github.com/leofle/trix/releases/tag/v1.8.5"
  },
- "releases": 59,
+ "releases": 60,
  "repo_stats": {
   "stars": 6,
   "forks": 1,
@@ -57,24 +57,24 @@
  },
  "homebrew_tap": {
   "clones_14d": {
-   "count": 142,
-   "uniques": 75
+   "count": 86,
+   "uniques": 48
   },
   "views_14d": {
-   "count": 3,
+   "count": 2,
    "uniques": 1
   }
  },
  "repo_traffic": {
   "clones_14d": {
-   "count": 1004,
-   "uniques": 277
+   "count": 730,
+   "uniques": 218
   },
   "views_14d": {
-   "count": 138,
-   "uniques": 30
+   "count": 116,
+   "uniques": 25
   }
  },
- "traffic_updated_at": "2026-12-20T11:57:37+00:00",
+ "traffic_updated_at": "2026-12-21T14:55:09+00:00",
  "traffic_note": null
 }
