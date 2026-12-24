@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-23T13:34:40+00:00",
+ "generated_at": "2026-12-24T13:40:21+00:00",
  "repo": "leofle/trix",
  "collecting_since": "2026-12-04",
  "downloads": {
-  "total": 1308,
-  "last_1d": 3,
+  "total": 1312,
+  "last_1d": 4,
   "last_7d": 45,
   "last_30d": null,
   "by_platform": [
    {
     "key": "macos-arm64",
     "label": "macOS \u00b7 Apple Silicon",
-    "count": 373
+    "count": 374
    },
    {
     "key": "macos-x86_64",
@@ -21,7 +21,7 @@
    {
     "key": "linux-x86_64",
     "label": "Linux \u00b7 x86_64",
-    "count": 396
+    "count": 399
    },
    {
     "key": "linux-arm64",
@@ -40,12 +40,12 @@
    }
   ],
   "pkgbuild": 84,
-  "checksums": 913
+  "checksums": 915
  },
  "latest_release": {
   "tag": "v1.8.5",
   "published_at": "2026-12-21T01:51:36Z",
-  "downloads": 28,
+  "downloads": 32,
   "url": "https://github.com/leofle/trix/releases/tag/v1.8.5"
  },
  "releases": 60,
@@ -75,6 +75,6 @@
    "uniques": 25
   }
  },
- "traffic_updated_at": "2026-12-23T13:34:40+00:00",
+ "traffic_updated_at": "2026-12-24T13:40:21+00:00",
  "traffic_note": null
 }
