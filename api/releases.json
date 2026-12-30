@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:53:28+00:00",
+ "generated_at": "2026-12-30T14:03:08+00:00",
  "repo": "leofle/trix",
  "platforms": {
   "macos-arm64": "macOS \u00b7 Apple Silicon",
@@ -14,17 +14,17 @@
    "tag": "v1.8.5",
    "published_at": "2026-12-21T01:51:36Z",
    "prerelease": false,
-   "downloads": 41,
+   "downloads": 44,
    "by_platform": {
-    "macos-arm64": 14,
+    "macos-arm64": 15,
     "macos-x86_64": 3,
-    "linux-x86_64": 17,
-    "linux-arm64": 3,
+    "linux-x86_64": 18,
+    "linux-arm64": 4,
     "arch-x86_64": 2,
     "arch-arm64": 2
    },
    "pkgbuild": 3,
-   "checksums": 34,
+   "checksums": 35,
    "other": 0,
    "url": "https://github.com/leofle/trix/releases/tag/v1.8.5"
   },
